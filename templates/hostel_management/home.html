@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            padding: 3rem;
+            max-width: 800px;
+            width: 90%;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+        }
+        .welcome {
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .feature-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .feature-card h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        .feature-card p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        .admin-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 2rem;
+            transition: background 0.3s ease;
+        }
+        .admin-link:hover {
+            background: #5a6fd8;
+        }
+        .status {
+            background: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border: 1px solid #c3e6cb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏠 {{ title }}</h1>
+        <p class="welcome">{{ welcome_message }}</p>
+        
+        <div class="status">
+            ✅ System is running successfully! All modules are operational.
+        </div>
+        
+        <div class="features">
+            <a href="/accounts/" class="feature-card" style="text-decoration: none; color: inherit;">
+                <h3>👥 Student Accounts</h3>
+                <p>Manage student profiles, registrations, and account information</p>
+            </a>
+            <a href="/rooms/" class="feature-card" style="text-decoration: none; color: inherit;">
+                <h3>🏠 Room Management</h3>
+                <p>Allocate rooms, track occupancy, and manage room assignments</p>
+            </a>
+            <a href="/complaints/" class="feature-card" style="text-decoration: none; color: inherit;">
+                <h3>📝 Complaints</h3>
+                <p>Handle student complaints and maintenance requests</p>
+            </a>
+            <a href="/leave-applications/" class="feature-card" style="text-decoration: none; color: inherit;">
+                <h3>📋 Leave Applications</h3>
+                <p>Process and manage student leave applications</p>
+            </a>
+        </div>
+        
+        <a href="/admin/" class="admin-link">Access Admin Panel</a>
+    </div>
+</body>
+</html>
